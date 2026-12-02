@@ -80,7 +80,7 @@ There are two types of mesh topology:
 ![Full Mesh Network Diagram](../Images/02-Full-Mesh-Network-Diagram.png)
 
 - **Partial Mesh:** Only selected locations have direct connections to multiple other locations.
-![Partial Mesh Network Diagram](../Images/03-Partial-Mesh-Network-Diagram.png)
+![Partial Mesh Network Diagram](../Images/02-Partial-Mesh-Network-Diagram.png)
 
 Mesh topologies provide greater redundancy and reliability but require more connections, increasing cost and complexity.
 
