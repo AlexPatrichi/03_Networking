@@ -88,6 +88,12 @@ A frame typically contains two addresses:
 | Purpose | Local delivery | End-to-end delivery |
 | Across routers | Addresses change at each routed hop | Addresses generally remain unchanged |
 
+Ethernet and IP headers store their addresses in a different order.
+- Layer 2 (Ethernet): Destination → Source.
+- Layer 3 (IP): Source → Destination.
+
+![Illustration of the Layer 2 (MAC) and Layer 3 (IP) address field order within an Ethernet frame.](../Images/03-Layer-2-and-Layer-3-Address-Order.png.png)
+
 ### Communication Across Different Networks
 
 When a packet travels across multiple networks, each router removes the incoming frame and encapsulates the packet into a new frame appropriate for the outgoing link.
